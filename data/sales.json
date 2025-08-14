@@ -1,0 +1,19 @@
+[
+    {
+        "sale_id": 1,
+        "timestamp": "2025-08-14T15:03:20.141836",
+        "items": [
+            {
+                "id": 1,
+                "name": "Coffee",
+                "price": 2.5
+            },
+            {
+                "id": 3,
+                "name": "Sandwich",
+                "price": 5.0
+            }
+        ],
+        "total_price": 7.5
+    }
+]
